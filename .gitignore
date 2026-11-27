@@ -1,0 +1,20 @@
+node_modules/
+.tanstack/
+.vercel/
+artifacts/
+attachments/
+screenshots/*.json
+screenshots/*.webm
+AGENTS.md
+AGENTS.project.md
+
+# platform cache; keep the dev auth flag
+.grok/*
+!.grok/app-env.json
+
+*.log
+.DS_Store
+dist/
+.output/
+.env
+.env.*

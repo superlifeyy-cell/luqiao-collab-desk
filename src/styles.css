@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #0e2744;
+  --color-navy-2: #16365c;
+  --color-ink: #1c2836;
+  --color-muted: #5d6b7a;
+  --color-line: #d5dee6;
+  --color-paper: #eef2f6;
+  --color-surface: #ffffff;
+  --color-brass: #8d6b2f;
+  --color-brass-soft: #f6f1e6;
+  --color-on-navy: #f4f7fb;
+  --color-pine: #2f5d4a;
+  --color-clay: #8a4b3a;
+  --font-sans: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", "WenQuanYi Zen Hei", sans-serif;
+  --font-serif: "Noto Serif SC", "Songti SC", "Noto Serif CJK SC", serif;
+  --radius-card: 0.75rem;
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+}
+
+.sheet-grid {
+  background-color: var(--color-paper);
+  background-image:
+    radial-gradient(circle, color-mix(in srgb, var(--color-line) 70%, transparent) 1px, transparent 1px);
+  background-size: 1.25rem 1.25rem;
+}
+
+.branch-0 { border-color: var(--color-navy); }
+.branch-1 { border-color: var(--color-brass); }
+.branch-2 { border-color: var(--color-pine); }
+.branch-3 { border-color: var(--color-clay); }
+
+@media (prefers-reduced-motion: reduce) {
+  .app-shell *,
+  .app-shell *::before,
+  .app-shell *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}
